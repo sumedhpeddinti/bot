@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+compile_commands.json
+neo_original/
+*.bin
+*.elf
