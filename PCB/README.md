@@ -3,7 +3,8 @@
 Main board and 3D-printed body for the desk bot. The pins match the existing firmware, so no pin changes are needed.
 
 ![Body](images/enclosure.png)
-![Board](images/pcb-top.png)
+![Board](images/pcb-3d.png)
+![Layer by layer](images/layer-by-layer.gif)
 
 ## Status
 
@@ -13,19 +14,19 @@ Design v1.0. **It has not been built yet.** KiCad's electrical and layout checks
 
 | Path | What it is |
 |---|---|
-| `pcb/neo-desk-bot.kicad_pro` | KiCad 9 project (schematic and board) |
-| `pcb/neo-desk-bot-schematic.pdf` | Schematic to read without KiCad |
-| `pcb/fab/neo-desk-bot-gerbers.zip` | Upload this to the PCB manufacturer |
-| `pcb/fab/neo-desk-bot-bom.csv` | Parts list |
-| `pcb/fab/neo-desk-bot-positions.csv` | Part positions for machine assembly |
-| `pcb/fab/neo-desk-bot.step` | 3D model of the board |
+| `neo-desk-bot.kicad_pro` | KiCad 9 project (schematic and board) |
+| `neo-desk-bot-schematic.pdf` | Schematic to read without KiCad |
+| `fab/neo-desk-bot-gerbers.zip` | Upload this to the PCB manufacturer |
+| `fab/neo-desk-bot-bom.csv` | Parts list |
+| `fab/neo-desk-bot-positions.csv` | Part positions for machine assembly |
+| `fab/neo-desk-bot.step` | 3D model of the board |
 | `enclosure/*.stl`, `*.step` | Printable parts, and editable versions |
 
 ## Ordering the board
 
 2 layers, 1.6 mm, 1 oz copper. Smallest track and gap 0.15 mm, smallest drill 0.3 mm.
 
-KiCad has no 3D model for some parts (such as the USB-C socket), so they are missing from the pictures and the STEP file. They are in the parts list.
+KiCad has no 3D model for a few parts (such as the USB-C socket). The simple shapes in `3dmodels/` stand in for them in the pictures and the STEP file. They show size and position only.
 
 ## Connections
 

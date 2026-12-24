@@ -2,6 +2,24 @@
 
 A port of [Neo - all-in-one desk bot](https://github.com/gokulraj381/Neo---all-in-one-bot) adapted for a separate **ESP32-S3 N16R8** (16 MB QIO Flash, 8 MB OPI PSRAM), a **1.28-inch 240×240 GC9A01 circular SPI TFT display** (7-pin, no `BLK`), and an **MPU6050** I2C motion sensor.
 
+## PCB
+
+![Finished board](PCB/images/pcb-3d.png)
+
+66 x 56 mm, 2 layers. ESP32-S3-WROOM-1 (N16R8) with USB-C, plus connectors for the round GC9A01 screen, the MPU6050 module and a top button.
+
+**Layer by layer** ([video](PCB/images/layer-by-layer.mp4))
+
+![Layer by layer, from outline to finished board](PCB/images/layer-by-layer.gif)
+
+| Top | Bottom |
+|---|---|
+| ![Top](PCB/images/pcb-top.png) | ![Bottom](PCB/images/pcb-bottom.png) |
+
+[Build guide](PCB/README.md) · [Schematic](PCB/neo-desk-bot-schematic.pdf) · [Gerbers](PCB/fab/neo-desk-bot-gerbers.zip) · [Parts list](PCB/fab/neo-desk-bot-bom.csv) · [printable robot body](PCB/enclosure)
+
+These are computer renders. The board has not been built yet.
+
 ## Features
 - **Eyes (Home):** Blinking orange eyes that track board tilt and adapt to flat or upright placement (returns after 10 s idle).
 - **MAZE:** 4-level circular tilt labyrinth with glowing ball, spark bursts, and best times saved in NVS flash.
